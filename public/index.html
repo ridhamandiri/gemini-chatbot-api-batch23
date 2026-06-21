@@ -2,19 +2,54 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Gemini AI Chatbot</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>RidhoBot Chatbot</title>
   <link rel="stylesheet" href="style.css"/>
 </head>
 <body>
-  <div class="container">
-    <h1>Gemini AI Chatbot</h1>
-    <div id="chat-box" class="chat-box"></div>
-    <form id="chat-form">
-      <input type="text" id="user-input" placeholder="Type your message..." autocomplete="off" required />
-      <button type="submit">Send</button>
-    </form>
+  <div class="app-wrapper">
+    <!-- Header -->
+    <div class="chat-header">
+      <div class="header-content">
+        <h1>RidhoBot</h1>
+        <p class="header-status">Online</p>
+      </div>
+      <div class="header-icon">💬</div>
+    </div>
+
+    <!-- Chat Container -->
+    <div class="chat-container">
+      <div id="chat-box" class="chat-box"></div>
+      
+      <!-- Initial Welcome Message -->
+      <div class="welcome-message" id="welcome-msg">
+        <div class="welcome-icon">👋</div>
+        <h2>Welcome to Gemini AI</h2>
+        <p>Start a conversation by typing your message below.</p>
+      </div>
+    </div>
+
+    <!-- Input Form -->
+    <div class="input-wrapper">
+      <form id="chat-form" class="chat-form">
+        <div class="input-group">
+          <input 
+            type="text" 
+            id="user-input" 
+            class="chat-input" 
+            placeholder="Type your message..." 
+            autocomplete="off" 
+            required 
+          />
+          <button type="submit" class="send-btn" title="Send message">
+            <span class="send-icon">✈️</span>
+          </button>
+        </div>
+      </form>
+      <p class="info-text">Powered by Google Gemini</p>
+    </div>
   </div>
+
   <script src="script.js"></script>
 </body>
 </html>
